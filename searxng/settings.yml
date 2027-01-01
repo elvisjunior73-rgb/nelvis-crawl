@@ -1,0 +1,6 @@
+use_default_settings: true
+server:
+  limiter: false        # not exposed: only NELVIS CRAWL talks to it
+  image_proxy: false
+search:
+  formats: [html, json]
