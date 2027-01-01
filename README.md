@@ -1,6 +1,6 @@
 # NELVIS CRAWL
 
-Give Claude and ChatGPT the web, from your own server. Read a page, a PDF or a whole site, search, extract contacts and tables, take screenshots, track changes. One container, no credits.
+Give Claude and ChatGPT the web, from your own server. Read a page, a PDF or a whole site, search, extract contacts and tables, take screenshots, track changes. Two containers (this service and SearXNG), no credits.
 
 [Version française](README.fr.md)
 
